@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew & Bloom - Where Artisanal Beans Meet Botanical Serenity</title>
+  <meta name="description" content="Welcome to Brew & Bloom, an urban sanctuary in Boston. Indulge in specialty coffee and explore our curated workshops amidst lush botanical beauty.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="index.html">Brew & Bloom</a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="#gather-and-learn">Events & Workshops</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero container">
+      <div class="hero-wrapper" style="background-image: url('assets/hero.jpg');">
+        <div class="hero-card">
+          <span class="label-caps">EST. 2024 • BOSTON</span>
+          <h1 class="display-lg">Where artisanal beans meet botanical serenity.</h1>
+          <p class="body-lg">Step into our urban sanctuary. A place designed for the intentional pause, the morning ritual, and the creative spark.</p>
+          <div class="hero-buttons">
+            <a href="menu.html" class="btn btn-primary">Explore Our Menu</a>
+            <a href="#lets-connect" class="btn btn-ghost">Visit Us Today</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info Section (Find Us & Daily Rituals) -->
+    <section class="info-section container">
+      <div class="info-grid">
+        <!-- Find Us -->
+        <div class="find-us-card">
+          <div>
+            <div class="icon-pin">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <h2 class="headline-md">Find Us</h2>
+            <address class="body-md">
+              123 Southern Park<br>
+              Josep Lane,<br>
+              Boston MA, 02008
+            </address>
+          </div>
+          <a href="#lets-connect" class="directions-link body-md">
+            Get Directions
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+
+        <!-- Daily Rituals -->
+        <div class="daily-rituals-card" style="background-image: url('assets/daily_rituals.jpg');">
+          <span class="daily-rituals-badge">Now Serving Seasonal Roasts</span>
+          <div class="daily-rituals-content">
+            <h2>Daily Rituals</h2>
+            <p class="body-md">Open Monday – Sunday | 7am – 6pm</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gather & Learn Section -->
+    <section id="gather-and-learn" class="container">
+      <div class="section-header">
+        <div class="section-header-left">
+          <span class="label-caps">Gather & Learn</span>
+          <h2 class="display-lg">Upcoming Workshops & Events</h2>
+          <p class="body-lg">Community is at the heart of Brew & Bloom. Join us for curated experiences that celebrate craft and connection.</p>
+        </div>
+        <div class="section-header-right">
+          <!-- View Full Calendar is removed as requested. In its place, we provide a Manage Events admin toggle -->
+          <button class="admin-trigger" id="open-admin-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Manage Events
+          </button>
+        </div>
+      </div>
+
+      <!-- Events Grid Container -->
+      <div class="events-grid" id="events-container">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Let's Connect Section -->
+    <section id="lets-connect" class="connect-section">
+      <div class="container connect-grid">
+        <div class="connect-info">
+          <h2 class="display-lg">Let's connect</h2>
+          <p class="body-lg lead">Whether you're looking to book our space for a private event or just want to know more about our beans, we're here to chat.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="contact-item-text">
+                <p class="label">Call Us</p>
+                <p class="value">(617) 555-0192</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-item-text">
+                <p class="label">Email Us</p>
+                <p class="value">hello@brewandbloom.co</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            </a>
+            <a href="#" class="social-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="connect-form">
+          <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" class="form-control" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="form-control" placeholder="How can we help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <h3>Brew & Bloom</h3>
+        <p>A curated space for the curious and the calm. Celebrating the harmony between coffee craft and botanical beauty.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="#gather-and-learn">Events & Workshops</a></li>
+          <li><a href="#lets-connect">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive botanical inspiration, brewing guides, and workshop invitations.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+          <input type="email" class="form-control" placeholder="Email" required>
+          <button type="submit" class="newsletter-submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 Brew & Bloom. Crafted for slow living.</p>
+      <div class="footer-social-icons">
+        <!-- coffee cup icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        <!-- leaf icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8a7 7 0 0 1-9 8.2z"></path><path d="M9 22v-4h4"></path></svg>
+        <!-- pin icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Passkey Login Modal -->
+  <div class="passkey-overlay" id="passkey-modal">
+    <div class="passkey-card">
+      <button class="passkey-card-close" id="close-passkey-btn" aria-label="Close modal">&times;</button>
+      
+      <div class="passkey-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8a7 7 0 0 1-9 8.2z"></path>
+          <path d="M9 22v-4h4"></path>
+        </svg>
+      </div>
+      
+      <h3 class="passkey-title">Brew & Bloom</h3>
+      <p class="passkey-subtitle">Please enter your passkey to continue</p>
+      
+      <!-- Error Message Box -->
+      <div class="passkey-error" id="passkey-error-msg">
+        kindly reachout to us for any inquiries
+      </div>
+      
+      <form id="passkeyForm" onsubmit="handlePasskeySubmit(event)">
+        <div class="passkey-field-group">
+          <label class="passkey-field-label" for="passkey-input">Passkey</label>
+          <div class="passkey-input-wrapper">
+            <input type="password" id="passkey-input" class="passkey-input" placeholder="••••••••" required>
+            <button type="button" class="passkey-toggle-visibility" id="toggle-passkey-visibility" aria-label="Toggle password visibility">
+              <svg id="eye-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn-primary passkey-submit">Continue</button>
+      </form>
+      
+      <div class="passkey-footer">
+        Securely Managed by Brew & Bloom Identity
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Modal (Event Manager) -->
+  <div class="modal-overlay" id="admin-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Manage Workshops & Events</h3>
+        <button class="modal-close" id="close-admin-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="body-md" style="margin-bottom: 20px;">Use this control panel to customize, add, or delete the workshops shown on the home page. Any changes will save locally and update the site dynamically.</p>
+        
+        <!-- List of events inside admin panel -->
+        <div class="manage-list" id="manage-list-container">
+          <!-- Populated by JavaScript -->
+        </div>
+
+        <button class="btn btn-ghost" style="width: 100%; border-style: dashed;" onclick="addNewEventForm()">
+          + Add New Event
+        </button>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" onclick="resetToDefaultEvents()">Reset to Defaults</button>
+        <div class="modal-footer-right">
+          <button class="btn btn-ghost" id="cancel-admin-btn">Cancel</button>
+          <button class="btn btn-primary" onclick="saveEventChanges()">Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Changes saved successfully!</div>
+
+  <!-- Client-side Logic Script -->
+  <script>
+    // Default events matching the brand styling & mockup
+    const defaultEvents = [
+      {
+        id: "1",
+        tag: "Workshop",
+        date: "Oct 24 • 10:00 AM",
+        title: "Latte Art Workshop",
+        description: "Master the silkiness of micro-foam and the precision of the pour in this hands-on session led by our head barista.",
+        image: "assets/latte_art.jpg",
+        linkText: "Reserve Spot"
+      },
+      {
+        id: "2",
+        tag: "Music",
+        date: "Oct 28 • 7:00 PM",
+        title: "Weekend Acoustic Session",
+        description: "Wind down with local folk artists. A night of soul-stirring melodies and candlelight coffee pairings.",
+        image: "assets/acoustic_session.jpg",
+        linkText: "Join Us"
+      },
+      {
+        id: "3",
+        tag: "Gardening",
+        date: "Nov 02 • 2:00 PM",
+        title: "Botanical Potting Class",
+        description: "Learn the art of nurturing indoor greens while sipping on our house-brewed botanical infusions.",
+        image: "assets/botanical_potting.jpg",
+        linkText: "Reserve Spot"
+      }
+    ];
+
+    let currentEvents = [];
+
+    // Load events from LocalStorage or fallback to defaults
+    function loadEvents() {
+      const stored = localStorage.getItem('bb_workshops');
+      if (stored) {
+        try {
+          currentEvents = JSON.parse(stored);
+        } catch(e) {
+          currentEvents = [...defaultEvents];
+        }
+      } else {
+        currentEvents = [...defaultEvents];
+        localStorage.setItem('bb_workshops', JSON.stringify(currentEvents));
+      }
+    }
+
+    // Render event cards to the landing page
+    function renderEventsUI() {
+      const container = document.getElementById('events-container');
+      if (!container) return;
+      
+      if (currentEvents.length === 0) {
+        container.innerHTML = `
+          <div style="grid-column: span 3; text-align: center; padding: 40px; border: 1px dashed var(--outline); border-radius: var(--rounded-md);">
+            <p class="body-md">No workshops currently scheduled. Open the Event Manager to add some!</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = currentEvents.map(event => `
+        <article class="event-card">
+          <div class="event-image">
+            <img src="${escapeHtml(event.image)}" alt="${escapeHtml(event.title)}" onerror="this.src='assets/latte_art.jpg'">
+          </div>
+          <div class="event-info">
+            <div class="event-meta">
+              <span class="event-tag">${escapeHtml(event.tag)}</span>
+              <span class="event-date">${escapeHtml(event.date)}</span>
+            </div>
+            <h3>${escapeHtml(event.title)}</h3>
+            <p>${escapeHtml(event.description)}</p>
+            <a href="#lets-connect" class="event-action">
+              ${escapeHtml(event.linkText)}
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Populate the admin control panel inputs
+    function renderAdminPanel() {
+      const container = document.getElementById('manage-list-container');
+      if (!container) return;
+
+      container.innerHTML = currentEvents.map((event, index) => `
+        <div class="manage-item" data-index="${index}">
+          <div class="manage-item-header">
+            <span class="manage-item-title">Event #${index + 1}: ${escapeHtml(event.title || 'Untitled')}</span>
+            <button class="btn-sm-delete" onclick="deleteEventForm(${index})">Delete</button>
+          </div>
+          <div class="manage-item-fields">
+            <div class="form-group">
+              <label>Event Title</label>
+              <input type="text" class="form-control event-input-title" value="${escapeHtml(event.title)}" placeholder="Latte Art Workshop" required>
+            </div>
+            <div class="form-group">
+              <label>Tag / Category</label>
+              <input type="text" class="form-control event-input-tag" value="${escapeHtml(event.tag)}" placeholder="Workshop" required>
+            </div>
+            <div class="form-group">
+              <label>Date & Time</label>
+              <input type="text" class="form-control event-input-date" value="${escapeHtml(event.date)}" placeholder="Oct 24 • 10:00 AM" required>
+            </div>
+            <div class="form-group">
+              <label>Button Action Link Text</label>
+              <input type="text" class="form-control event-input-link" value="${escapeHtml(event.linkText || 'Reserve Spot')}" placeholder="Reserve Spot" required>
+            </div>
+            <div class="form-group field-span-2">
+              <label>Image Source Path (or URL)</label>
+              <input type="text" class="form-control event-input-image" value="${escapeHtml(event.image)}" placeholder="assets/latte_art.jpg" required>
+            </div>
+            <div class="form-group field-span-2">
+              <label>Event Description</label>
+              <textarea class="form-control event-input-desc" placeholder="Details about this workshop..." required>${escapeHtml(event.description)}</textarea>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Add empty form container for a new event
+    function addNewEventForm() {
+      const images = ['assets/latte_art.jpg', 'assets/acoustic_session.jpg', 'assets/botanical_potting.jpg'];
+      const randomImage = images[Math.floor(Math.random() * images.length)];
+      
+      currentEvents.push({
+        id: Date.now().toString(),
+        tag: 'Workshop',
+        date: 'New Date • 12:00 PM',
+        title: 'New Class',
+        description: 'Describe the upcoming class here.',
+        image: randomImage,
+        linkText: 'Reserve Spot'
+      });
+      renderAdminPanel();
+    }
+
+    // Delete event form card from working array
+    function deleteEventForm(index) {
+      currentEvents.splice(index, 1);
+      renderAdminPanel();
+    }
+
+    // Save inputs back to localStorage & refresh main UI
+    function saveEventChanges() {
+      const items = document.querySelectorAll('#manage-list-container .manage-item');
+      const updatedEvents = [];
+      
+      let isValid = true;
+      items.forEach(item => {
+        const title = item.querySelector('.event-input-title').value.trim();
+        const tag = item.querySelector('.event-input-tag').value.trim();
+        const date = item.querySelector('.event-input-date').value.trim();
+        const linkText = item.querySelector('.event-input-link').value.trim();
+        const image = item.querySelector('.event-input-image').value.trim();
+        const description = item.querySelector('.event-input-desc').value.trim();
+
+        if (!title || !tag || !date || !linkText || !image || !description) {
+          isValid = false;
+        }
+
+        updatedEvents.push({
+          id: Date.now().toString() + Math.random().toString(),
+          title,
+          tag,
+          date,
+          linkText,
+          image,
+          description
+        });
+      });
+
+      if (!isValid) {
+        alert("Please fill in all fields before saving.");
+        return;
+      }
+
+      currentEvents = updatedEvents;
+      localStorage.setItem('bb_workshops', JSON.stringify(currentEvents));
+      renderEventsUI();
+      closeModal();
+      showToast("Changes saved successfully!");
+    }
+
+    // Reset workshops to the initial hardcoded list
+    function resetToDefaultEvents() {
+      if (confirm("Are you sure you want to reset all workshops to the defaults?")) {
+        currentEvents = [...defaultEvents];
+        localStorage.setItem('bb_workshops', JSON.stringify(currentEvents));
+        renderEventsUI();
+        renderAdminPanel();
+        closeModal();
+        showToast("Workshops reset to defaults.");
+      }
+    }
+
+    // Toast utility
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.innerText = message;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3000);
+    }
+
+    // Modal Control UI
+    const modal = document.getElementById('admin-modal');
+    const openBtn = document.getElementById('open-admin-btn');
+    const closeBtn = document.getElementById('close-admin-btn');
+    const cancelBtn = document.getElementById('cancel-admin-btn');
+
+    // Passkey Modal Control UI
+    const passkeyModal = document.getElementById('passkey-modal');
+    const closePasskeyBtn = document.getElementById('close-passkey-btn');
+    const passkeyInput = document.getElementById('passkey-input');
+    const passkeyError = document.getElementById('passkey-error-msg');
+    const togglePasskeyVisibility = document.getElementById('toggle-passkey-visibility');
+    const eyeIcon = document.getElementById('eye-icon');
+
+    function openPasskeyModal() {
+      passkeyInput.value = '';
+      passkeyInput.type = 'password';
+      updateEyeIcon(false);
+      passkeyError.classList.remove('active');
+      passkeyModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePasskeyModal() {
+      passkeyModal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Toggle Visibility of Passkey Input
+    togglePasskeyVisibility.addEventListener('click', () => {
+      if (passkeyInput.type === 'password') {
+        passkeyInput.type = 'text';
+        updateEyeIcon(true);
+      } else {
+        passkeyInput.type = 'password';
+        updateEyeIcon(false);
+      }
+    });
+
+    function updateEyeIcon(visible) {
+      if (visible) {
+        eyeIcon.innerHTML = `
+          <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+          <line x1="1" y1="1" x2="23" y2="23"></line>
+        `;
+      } else {
+        eyeIcon.innerHTML = `
+          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        `;
+      }
+    }
+
+    // Validate passkey and handle redirection to admin panel
+    function handlePasskeySubmit(event) {
+      event.preventDefault();
+      const enteredValue = passkeyInput.value.trim();
+      
+      // Default passcode: bloom123
+      if (enteredValue === 'bloom123') {
+        passkeyError.classList.remove('active');
+        closePasskeyModal();
+        openAdminModal();
+      } else {
+        passkeyError.classList.add('active');
+        passkeyInput.value = '';
+        passkeyInput.focus();
+      }
+    }
+
+    function openAdminModal() {
+      loadEvents();
+      renderAdminPanel();
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAdminModal() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Alias functions to keep save/reset methods working
+    function openModal() { openPasskeyModal(); }
+    function closeModal() { closeAdminModal(); }
+
+    openBtn.addEventListener('click', openPasskeyModal);
+    closePasskeyBtn.addEventListener('click', closePasskeyModal);
+    closeBtn.addEventListener('click', closeAdminModal);
+    cancelBtn.addEventListener('click', closeAdminModal);
+    
+    passkeyModal.addEventListener('click', (e) => {
+      if (e.target === passkeyModal) closePasskeyModal();
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeAdminModal();
+    });
+
+    // Form Submissions
+    function handleInquirySubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value;
+      alert(`Thank you, ${name}! Your inquiry has been sent. We'll be in touch soon.`);
+      document.getElementById('inquiryForm').reset();
+    }
+
+    function handleNewsletterSubmit(event) {
+      event.preventDefault();
+      alert("Thank you for subscribing to our newsletter!");
+      event.target.reset();
+    }
+
+    // Helper functions
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Initialize Page
+    loadEvents();
+    renderEventsUI();
+  </script>
+</body>
+</html>
